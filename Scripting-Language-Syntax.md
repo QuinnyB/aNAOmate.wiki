@@ -63,8 +63,8 @@ A list of commands/actions will print out in the history
 `{pause}`  
 The robot will wait for input prior to animating or running the next line  
 
-`{pause:3}`  
+`{pause=3}`  
 The robot will pause for 3 seconds prior to animating or running the next line  
 
-`{1:animation 1 | 2:animation 2}`    
+`{1=animation 1 | 2=animation 2}`    
 The robot will perform `animation 1` if input `1` is received, or `animation 2` if input `2` is received.
