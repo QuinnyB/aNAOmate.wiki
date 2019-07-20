@@ -68,3 +68,17 @@ The robot will pause for 3 seconds prior to animating or running the next line
 
 `{1=animation 1 | 2=animation 2}`    
 The robot will perform `animation 1` if input `1` is received, or `animation 2` if input `2` is received.
+
+`{shout}`  
+The robot's volume changes to full
+
+`{mute}`  
+The robot's volume changes to 0
+
+`{setVol= # }`
+The robot's volume changes to whatever # is (as a percent, i.e. "50"). If no params (`{setVol}`) default to 50%.
+
+`{status}`  
+Prints out(?) the current robot status to the history window
+
+
