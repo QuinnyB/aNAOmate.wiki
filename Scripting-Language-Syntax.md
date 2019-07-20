@@ -37,47 +37,47 @@ Scripts can contain a list of multiple inputs.
 
 ### Animating 
 By default, just submitting text will get the robot to say it:  
+```
 Input: `hello world`  
 Output: The robot says "hello world"
+```
 
 Movements can be run using semi-colons:  
+```
 Input: `wave;`  
 Output: The robot waves it's arm.
+```
 
 These two can be combined to get the robot to move and speak at the same time:  
-Input: `wave;hello world`  
+```
+Input: `wave; hello world`  
 Output: The robot waves and says "hello world"
-
+```
 
 ### Controlling
-Brackets are used to indicate that the animation or command should be repeated:   
+Brackets are used to indicate that the input should be repeated:   
 Input:`[4]Very talented Prime Minister` OR `Very talented Prime Minister[4]`  
 Output: The robot says "Very talented Prime Minister" four times.
 
-
-Braces are used for indicating a command. Commands may possibly contain reserved commands, colons, repetitions, and animations:  
+Braces are used for indicating a command. Commands contain a single reserved `command` word. Some `commands` take arguments, and they are passed with the syntax `command=args`.  
 Input: `{pause}I think water is overrated`  
 Output: The robot waits until an input is received before saying "I think water is overrated"
 
+# Commands
+`{help}`  
+A list of commands/actions will print out in the history  
 
-# Possible Commands
 `{rest}`  
 The robot will go to rest/sleep mode  
 
 `{wake}`  
 The robot will wake up into animated life mode  
 
-`{help}`  
-A list of commands/actions will print out in the history  
-
 `{pause}`  
 The robot will wait for input prior to animating or running the next line  
 
 `{pause=3}`  
 The robot will pause for 3 seconds prior to animating or running the next line  
-
-`{1=animation 1 | 2=animation 2}`    
-The robot will perform `animation 1` if input `1` is received, or `animation 2` if input `2` is received.
 
 `{shout}`  
 The robot's volume changes to full
@@ -91,4 +91,19 @@ The robot's volume changes to whatever # is (as a percent, i.e. "50"). If no par
 `{status}`  
 Prints out(?) the current robot status to the history window
 
+## Branching
 
+An input can also be passed an optional branching follow-up.
+
+```
+input(branching)
+{command=args} movement; line_to_say [repeat] (branching)
+```
+
+For instance, if you want to give input and then have two follow-up animations for the robot to perform, you might write a script as follows:
+
+```
+Hello, how are you? (1=good|2=oh no)
+```
+
+The robot will perform the animation saying the input `line_to_say` and then wait until the human user inputs one of two branch choices: `1` or `2`. Each branch would correspond with the animation after the equals sign. Multiple follow-up animations are separated by the `|` operator. 
