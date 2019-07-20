@@ -24,37 +24,46 @@ Basic idea:
 * More sophisticated control is possible, but less likely to be run live.
 
 ### Animating 
-By default, just submitting text will get the robot to say it:
-Input: `hello world`
+By default, just submitting text will get the robot to say it:  
+Input: `hello world`  
 Output: The robot says "hello world"
 
-Movements can be run using semi-colons:
-Input: `wave;`
+
+Movements can be run using semi-colons:  
+Input: `wave;`  
 Output: The robot waves it's arm.
 
-These two can be combined to get the robot to move and speak at the same time:
-Input: `wave;hello world`
+These two can be combined to get the robot to move and speak at the same time:  
+Input: `wave;hello world`  
 Output: The robot waves and says "hello world"
 
+
 ### Controlling
-Brackets are used to indicate that the animation or command should be repeated:
-Input:`[4]Very talented Prime Minister` OR `Very talented Prime Minister[4]`
+Brackets are used to indicate that the animation or command should be repeated:   
+Input:`[4]Very talented Prime Minister` OR `Very talented Prime Minister[4]`  
 Output: The robot says "Very talented Prime Minister" four times.
 
-Braces are used for indicating a command. Commands may possibly contain reserved commands, colons, repetitions, and animations:
-Input: `{pause}I think water is overrated`
+
+Braces are used for indicating a command. Commands may possibly contain reserved commands, colons, repetitions, and animations:  
+Input: `{pause}I think water is overrated`  
 Output: The robot waits until an input is received before saying "I think water is overrated"
 
-#Possible Commands
-**{rest}**
-The robot will go to rest/sleep mode
-**{wake}**
-The robot will wake up into animated life mode
-**{help}**
-A list of commands/actions will print out in the history
-**{pause}**
-The robot will wait for input prior to animating or running the next line
-**{pause:3}**
-The robot will pause for 3 seconds prior to animating or running the next line
-**{1:_animation 1_ | 2:_animation 2_}**
+
+# Possible Commands
+`{rest}`  
+The robot will go to rest/sleep mode  
+
+`{wake}`  
+The robot will wake up into animated life mode  
+
+`{help}`  
+A list of commands/actions will print out in the history  
+
+`{pause}`  
+The robot will wait for input prior to animating or running the next line  
+
+`{pause:3}`  
+The robot will pause for 3 seconds prior to animating or running the next line  
+
+`{1:_animation 1_ | 2:_animation 2_}`    
 The robot will perform `animation 1` if input `1` is received, or `animation 2` if input `2` is received.
