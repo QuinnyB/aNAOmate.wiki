@@ -17,17 +17,18 @@
 * A loaded conversation could be parsed into a html GUI that they can interact with (would have to be built in js)
 
 # Proposed Syntax
-Inspired by MariNaoette project
+Inspired by MariNaoette project.
 
 Basic idea:
 * The main goal is for the language to allow you to rapidly control movement and speech of the robot
 * More sophisticated control is possible, but less likely to be run live.
 
+General syntax of a single animation: `[ (gesture;)line_to_say ]` where the gesture in brackets is optional.
+
 ### Animating 
 By default, just submitting text will get the robot to say it:  
 Input: `hello world`  
 Output: The robot says "hello world"
-
 
 Movements can be run using semi-colons:  
 Input: `wave;`  
