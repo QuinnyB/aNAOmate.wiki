@@ -18,6 +18,7 @@
 
 # Proposed Syntax
 Inspired by MariNaoette project
+
 Basic idea:
 * The main goal is for the language to allow you to rapidly control movement and speech of the robot
 * More sophisticated control is possible, but less likely to be run live.
