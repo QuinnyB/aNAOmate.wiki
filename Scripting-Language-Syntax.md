@@ -4,9 +4,9 @@
 * Robot Gestures
 * Wait for input/next
 * Sleep/Wake
+* Repeat `n` times
 ### Would Be Nice
 * Time delay
-* Repeat `n` times
 * Branching behaviour based on input
 
 # Use Cases
