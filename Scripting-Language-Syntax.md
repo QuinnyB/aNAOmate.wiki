@@ -23,7 +23,7 @@ Basic idea:
 * The main goal is for the language to allow you to rapidly control movement and speech of the robot
 * More sophisticated control is possible, but less likely to be run live.
 
-General syntax of a single animation: `[ (movement;) (line_to_say) ]` where either the `movement` or the `line_to_say` are optional.
+The most general syntax of a single input is: `[ {command} movement; line_to_say ]` where either the `movement` or the `line_to_say` are optional.
 
 ### Animating 
 By default, just submitting text will get the robot to say it:  
