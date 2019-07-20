@@ -73,10 +73,10 @@ The robot will go to rest/sleep mode
 `{wake}`  
 The robot will wake up into animated life mode  
 
-`{pause}`  
+`{wait}`  
 The robot will wait for input prior to animating or running the next line  
 
-`{pause=3}`  
+`{wait=3}`  
 The robot will pause for 3 seconds prior to animating or running the next line  
 
 `{shout}`  
