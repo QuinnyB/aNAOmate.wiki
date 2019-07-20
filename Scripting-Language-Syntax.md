@@ -23,7 +23,17 @@ Basic idea:
 * The main goal is for the language to allow you to rapidly control movement and speech of the robot
 * More sophisticated control is possible, but less likely to be run live.
 
-The most general syntax of a single input is: `[ {command} movement; line_to_say ]` where either the `movement` or the `line_to_say` are optional.
+The most general syntax of a single input is: `{command=args} movement; line_to_say [repeat]`. The `movement; line_to_say` are the animation. 
+
+`Commands` are parsed and matched to a predefined list, as are the `movements`. `line_to_say` is a string which is stripped of all non-alphanumeric characters (except for periods and commas), then converted to lowercase. `repeat` is an integer above `1` and below `20` (as a failsafe). A list of `inputs` is called a `script`, for instance:
+
+```sh
+Hello, how are you? 
+Good thank you for asking.
+```
+
+Scripts can contain a list of multiple inputs.
+
 
 ### Animating 
 By default, just submitting text will get the robot to say it:  
