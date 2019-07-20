@@ -75,7 +75,7 @@ The robot's volume changes to full
 `{mute}`  
 The robot's volume changes to 0
 
-`{setVol= # }`
+`{setVol= # }`  
 The robot's volume changes to whatever # is (as a percent, i.e. "50"). If no params (`{setVol}`) default to 50%.
 
 `{status}`  
