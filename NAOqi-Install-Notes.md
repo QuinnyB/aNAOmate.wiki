@@ -14,8 +14,8 @@ As this repository uses a specific version of `pynaoqi` software, it is recommen
 
 ```sh
 # clone the repository
-/usr/bin/python -m pip install --upgrade pip
-/usr/bin/python -m pip install -r requirements.txt
+/usr/bin/python -m pip install --upgrade pip --user
+/usr/bin/python -m pip install -r requirements.txt --user
 
 # Ensure that the supporting files are decompressed
 tar -xvzf pynaoqi-python2.7-2.1.4.13-mac64.tar.gz
