@@ -6,4 +6,4 @@ This page includes instructions for quickly testing changes to aNAOmate without 
 4. Open internet browser to localhost:8000
 5. Add "?robot=[IP address of robot]" to web address
 
-Note that this requires you to have python 2.7 installed. 
+Note that this method requires you to have python 2.7 installed. 
