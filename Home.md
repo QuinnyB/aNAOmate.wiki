@@ -1,3 +1,6 @@
-Eventually this wiki can be used to detail how to use/modify the project. 
+<h1 align = "center"> aNAOmate Wiki </h1>
 
-For now I'm using it to go over script syntax options
+<br/>
+<p align="center">Welcome to the aNAOmate wiki! This document will guide users on the usage of the aNAOmate web application, as well as offer guidelines for future developers.<p/>
+<br/>
+<p align="center">For questions about the project contact Quinn Boser (boser@ualberta.ca)</p>
