@@ -3,7 +3,7 @@ You can make the robot move by typing the name of an installed behavior followed
 
 > Example: Typing `Hello_1;` will run that behavior (the robot does a waving motion).
 
-<div style="text-align:center"><img src="https://user-images.githubusercontent.com/22296749/67133097-8e9e4100-f1c8-11e9-9a30-fad97f6c10b7.png" height="400" width="auto"></div>
+<div style="text-align:center"><img src="https://user-images.githubusercontent.com/22296749/67133097-8e9e4100-f1c8-11e9-9a30-fad97f6c10b7.png" max-height="400" width="auto"></div>
 
 You can also type part of the name of a behavior and aNAOmate will search for a likely match and run it.
 
