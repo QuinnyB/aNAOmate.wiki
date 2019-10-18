@@ -3,7 +3,7 @@ You can make the robot move by typing the name of an installed behavior followed
 
 > Example: Typing `Hello_1;` will run that behavior (the robot does a waving motion).
 
-<div style="text-align:center"><img src="https://user-images.githubusercontent.com/22296749/67133097-8e9e4100-f1c8-11e9-9a30-fad97f6c10b7.png" max-height="200" width="auto"></div>
+<img src="https://user-images.githubusercontent.com/22296749/67133097-8e9e4100-f1c8-11e9-9a30-fad97f6c10b7.png">
 
 You can also type part of the name of a behavior and aNAOmate will search for a likely match and run it.
 
@@ -18,7 +18,12 @@ You can make the robot talk by typing the text you want it to say into the input
 
 > Example: `Hello my name is NAO`
 
+<img src="https://user-images.githubusercontent.com/22296749/67133802-c2c73100-f1cb-11e9-8f95-f0369b1ed8ac.png">
+
+
 ## Combining Movement and Speech
 You can make the robot move and talk at the same time by first typing the name of an installed behavior (full or partial, as above) followed by a **semi-colon**, and then typing the text you'd like it to say. Then click the **Submit** button or press the **Enter** key to run the command.
 
 > Example: `Happy; Hello my name is NAO`
+
+<img src="https://user-images.githubusercontent.com/22296749/67133881-42ed9680-f1cc-11e9-976b-57a51a28701d.png">
