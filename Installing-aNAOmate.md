@@ -22,8 +22,6 @@ If you have the Choregraphe software, follow these instructions to install aNAOm
 
 <img src="https://user-images.githubusercontent.com/22296749/67181215-26528980-f399-11e9-8d9a-f98190ef7849.png" width=600 />
 
-&nbsp; 
-
 
 ***
 
