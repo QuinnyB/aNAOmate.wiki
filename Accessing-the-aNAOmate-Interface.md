@@ -10,3 +10,7 @@ To access the interface:
 5. You should see the aNAOmate user interface (you may first be required to enter the username and password associated with your NAO robot)
 
 ![interface](https://user-images.githubusercontent.com/22296749/67179975-5861ec80-f395-11e9-8df7-3fb659c0a5ea.png)
+
+***
+
+**Next:** [Using the aNAOmate Interface](https://github.com/QuinnyB/aNAOmate/wiki/Using-the-aNAOmate-Interface)
