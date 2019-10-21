@@ -48,7 +48,7 @@ You can make the robot pause the execution of commands by submitting the word 'p
 
 While paused, commands can still be submitted, which will go to the bottom of the input history, but no commands will be executed by the robot.
 
-When you wants to continue they can click the green **Play** button. The robot will then resume executing commands normally, starting right where it left off.
+When you want to continue, click the green **Play** button. The robot will then resume executing commands normally, starting right where it left off.
 
 ## Saving a Script
 
