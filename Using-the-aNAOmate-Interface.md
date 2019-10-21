@@ -6,6 +6,9 @@ Contents:
 * [Combining Movement and Speech](#combining-movement-and-speech)
 * [Input History](#input-history)
 * [Pausing](#pausing)
+* [Saving a Script](#saving-a-script)
+* [Loading a Script](#loading-a-script)
+* [Behavior Sidebar](#behavior-sidebar)
 
 ## Movement
 You can make the robot move by typing the name of an installed behavior followed by a **semi-colon** into the input field and clicking **Submit** or pressing the **Enter** key. 
@@ -58,6 +61,6 @@ You can save the list commands in the Input History to a text file by pressing t
 
 You can load a saved script or a new script that you have created in a text file (.txt file extension) but pressing the **Load** button at the top of the Input History display box. This will load the list of commands in the text file into the Input History (with each line in the text file submitted as a separate command). However, the robot will _not_ start to execute the commands. To begin execution of the commands, press the green **Play** button. 
 
-## The Behavior Sidebar
+## Behavior Sidebar
 
 Open the behavior sidebar by clicking the **Behaviors** button at the top-right of the screen, and expand the **Stand** sub-menu. You can then see a list of behaviors that are installed on the robot. Choose a behavior from the list by clicking on it. The behavior will show up in the input field. Finally, click the **submit** button to start executing the command.
