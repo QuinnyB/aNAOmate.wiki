@@ -27,3 +27,9 @@ You can make the robot move and talk at the same time by first typing the name o
 > Example: `Happy; Hello my name is NAO`
 
 <img src="https://user-images.githubusercontent.com/22296749/67133881-42ed9680-f1cc-11e9-976b-57a51a28701d.png">
+
+## Using the behavior sidebar
+
+Open the behavior sidebar by clicking the **Behaviors** button at the top-right of the screen. Expand the **Stand** sub-menu by clicking on it, then choose a behavior from the list by clicking on it. The behavior will 
+
+## Pausing 
