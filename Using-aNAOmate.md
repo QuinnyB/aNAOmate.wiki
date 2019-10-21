@@ -18,7 +18,7 @@ You can make the robot talk by typing the text you want it to say into the input
 
 > Example: `Hello my name is NAO`
 
-<img src="https://user-images.githubusercontent.com/22296749/67133802-c2c73100-f1cb-11e9-8f95-f0369b1ed8ac.png">
+<img src="https://user-images.githubusercontent.com/22296749/67175611-02d11400-f384-11e9-9cbf-25d382747985.png">
 
 
 ## Combining Movement and Speech
@@ -26,7 +26,7 @@ You can make the robot move and talk at the same time by first typing the name o
 
 > Example: `Happy; Hello my name is NAO`
 
-<img src="https://user-images.githubusercontent.com/22296749/67133881-42ed9680-f1cc-11e9-976b-57a51a28701d.png">
+<img src="">
 
 ## Using the behavior sidebar
 
