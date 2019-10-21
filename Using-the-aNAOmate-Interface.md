@@ -39,7 +39,8 @@ You can make the robot move and talk at the same time by first typing the name o
 
 ## Input History
 
-The input history box displays previous commands, the currently executing command, and future commands. When you click submit on a command it will be placed at the bottom of the input history. When many commands are submitted they will stack up in the input history as they wait to be executed. The command that is currently being executed by the robot will be highlighted in blue. When the robot finished executing a command it will move down to the next command until it reaches the bottom or encounters a [`{pause}` command](#pausing).
+The input history box displays all commands that have been submitted for the robot to execute. The most recently submitted command is always added to the bottom of the input history.
+If commands are submitted more quickly than the robot can execute them, new commands will still be added to the input history. The command that is currently being executed by the robot will be highlighted in blue. When the robot finished executing a command it will move down to the next command that was submitted until it reaches the bottom or encounters a [`{pause}` command](#pausing).
 
 ## Pausing
 
