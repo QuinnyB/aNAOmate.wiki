@@ -8,7 +8,7 @@ If you have the Choregraphe software, follow these instructions to install aNAOm
 1. In a file explorer, navigate to the `aNAOmate.pml` file in the `src` folder 
 2. Double-click `aNAOmate.pml` to open the aNAOmate project in Choregraphe
 
-![opening](https://user-images.githubusercontent.com/22296749/67180303-724fff00-f396-11e9-9b4f-97ee9ef98186.png)
+![opening](https://user-images.githubusercontent.com/22296749/67180444-eb4f5680-f396-11e9-892c-422976819111.png)
 
 3. In Choregraphe, connect to your NAO robot
 4. Click the **"Package and install current project to the robot"** button on the Robot Applications panel
