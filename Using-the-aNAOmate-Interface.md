@@ -30,10 +30,17 @@ You can make the robot move and talk at the same time by first typing the name o
 
 ## Input History
 
+The input history box displays previous commands, the currently executing command, and future commands. When you click submit on a command it will be placed at the bottom of the input history. When many commands are submitted they will stack up in the input history as they wait to be executed. The command that is currently being executed by the robot will be highlighted in blue. When the robot finished executing a command it will move down to the next command until it reaches the bottom or encounters a `{pause}` statement.
+
+## The {pause} Statement
+
+The user can make the robot pause the execution of commands by submitting the word 'pause' surrounded by curly-brackets, like this: `{pause}`
+
+While paused, commands can still be submitted, which will go to the bottom of the input history, but no commands will be executed by the robot.
+
+When the user wants to continue they can click the green **Play** button. The robot will then resume executing commands normally, starting right where it left off.
 
 
 ## Using the behavior sidebar
 
-Open the behavior sidebar by clicking the **Behaviors** button at the top-right of the screen. Expand the **Stand** sub-menu by clicking on it, then choose a behavior from the list by clicking on it. The behavior will 
-
-## Pausing 
+Open the behavior sidebar by clicking the **Behaviors** button at the top-right of the screen, and expand the **Stand** sub-menu. You can then see a list of behaviors that are installed on the robot. Choose a behavior from the list by clicking on it. The behavior will show up in the input field. Finally, click the **submit** button to start executing the command.
