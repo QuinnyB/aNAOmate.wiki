@@ -27,4 +27,4 @@ If you have the Choregraphe software, follow these instructions to install aNAOm
 
 ***
 
-**Next:** [Accessing aNAOmate](https://github.com/QuinnyB/aNAOmate/wiki/Accessing-the-aNAOmate-Interface) 
+**Next:** [Accessing the aNAOmate Interface](https://github.com/QuinnyB/aNAOmate/wiki/Accessing-the-aNAOmate-Interface) 
