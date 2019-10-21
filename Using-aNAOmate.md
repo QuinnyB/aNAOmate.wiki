@@ -26,7 +26,7 @@ You can make the robot move and talk at the same time by first typing the name o
 
 > Example: `Happy; Hello my name is NAO`
 
-<img src="">
+<img src="https://user-images.githubusercontent.com/22296749/67175872-f0a3a580-f384-11e9-8e97-54dd494b0a82.png">
 
 ## Using the behavior sidebar
 
