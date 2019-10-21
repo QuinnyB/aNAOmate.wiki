@@ -52,9 +52,11 @@ When you wants to continue they can click the green **Play** button. The robot w
 
 ## Saving a Script
 
+You can save the list commands in the Input History to a text file by pressing the **Save** button at the top of the Input History display box. A dialog box will pop up and ask you to name the file, which will be automatically save to your **Downloads** folder.
 
 ## Loading a Script
 
+You can load a saved script or a new script that you have created in a text file (.txt file extension) but pressing the **Load** button at the top of the Input History display box. This will load the list of commands in the text file into the Input History (with each line in the text file submitted as a separate command). However, the robot will _not_ start to execute the commands. To begin execution of the commands, press the green **Play** button. 
 
 ## The Behavior Sidebar
 
