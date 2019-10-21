@@ -11,5 +11,8 @@ If you have the Choregraphe software, follow these instructions to install aNAOm
 ![opening](https://user-images.githubusercontent.com/22296749/67180444-eb4f5680-f396-11e9-892c-422976819111.png)
 
 3. In Choregraphe, connect to your NAO robot
+
+![connect](https://user-images.githubusercontent.com/22296749/67180718-a546c280-f397-11e9-8c80-e6bd43bcb065.png)
+
 4. Click the **"Package and install current project to the robot"** button on the Robot Applications panel
 
