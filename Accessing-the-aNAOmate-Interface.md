@@ -3,7 +3,7 @@ To access the interface:
 1. Ensure you are connected to the same network as your NAO robot
 2. Determine the current IP address of your robot by clicking its chest button
 3. Open an internet browser (ex: Google Chrome, Mozilla Firefox, Safari, Microsoft Edge...)
-4. In the address bar type: `https://[IP-address-of-your-NAO]/apps/aNAOmate`
+4. In the address bar type: `http://[IP-address-of-your-NAO]/apps/aNAOmate`
 
 ![ip_address](https://user-images.githubusercontent.com/22296749/67179764-a4f8f800-f394-11e9-9f54-849afa5e7617.PNG)
 
