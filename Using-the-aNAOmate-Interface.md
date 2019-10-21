@@ -28,6 +28,10 @@ You can make the robot move and talk at the same time by first typing the name o
 
 <img src="https://user-images.githubusercontent.com/22296749/67176096-e8983580-f385-11e9-90ed-a87c05269f1a.png">
 
+## Input History
+
+
+
 ## Using the behavior sidebar
 
 Open the behavior sidebar by clicking the **Behaviors** button at the top-right of the screen. Expand the **Stand** sub-menu by clicking on it, then choose a behavior from the list by clicking on it. The behavior will 
